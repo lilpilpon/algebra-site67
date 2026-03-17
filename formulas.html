@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Формулы и шпаргалки</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header class="site-header">
+
+  <div class="header-top">
+    <h1 class="logo">Алгебра: контрольные</h1>
+
+    <div class="right-controls">
+      <button id="themeToggle" class="theme-btn">🌙</button>
+      <div class="burger" id="burger">☰</div>
+    </div>
+  </div>
+
+  <nav class="main-nav" id="menu">
+  <nav class="main-nav">
+    <a href="index.html">Главная</a>
+    <a href="conspects.html">Конспекты</a>
+    <a href="formulas.html">Формулы</a>
+    <a href="tests.html">Тесты</a>
+    <a href="final.html">Контрольная</a>
+    <a href="about.html">О проекте</a>
+  </nav>
+
+</header>
+
+<div class="test">
+    <h2>Рациональные уравнения</h2>
+    <p><b>Рациональное выражение:</b>  P(x)/Q(x)</p>
+    <p><b>ОДЗ:</b> Q(x) ≠ 0</p>
+    <p><b>Уравнение вида:</b>  P(x)/Q(x) = 0 → P(x) = 0</p>
+    <p><b>Метод интервалов:</b> применяется для дробно‑рациональных неравенств</p>
+    <p><b>Шаги:</b> найти нули числителя и знаменателя → отметить на оси → определить знаки</p>
+</div>
+
+<div class="test">
+    <h2>Системы линейных уравнений</h2>
+    <p><b>Метод подстановки:</b> выразить одну переменную → подставить → решить</p>
+    <p><b>Метод сложения:</b> привести к противоположным коэффициентам → сложить уравнения</p>
+    <p><b>Определитель (Крамер):</b> 
+        D = a₁b₂ − a₂b₁<br>
+        x = Dₓ/D, y = Dᵧ/D
+    </p>
+</div>
+
+<div class="test">
+    <h2>Степенная функция</h2>
+    <p><b>Вид:</b> y = xⁿ</p>
+    <p><b>Чётность:</b> n чётное → функция чётная; n нечётное → нечётная</p>
+    <p><b>Графики:</b> n=2 — парабола; n=3 — кубическая кривая</p>
+    <p><b>Свойства:</b> при n>0 функция возрастает на x>0</p>
+</div>
+
+<div class="test">
+    <h2>Корень n-й степени</h2>
+    <p><b>Определение:</b> ⁿ√a = b ⇔ bⁿ = a</p>
+    <p><b>ОДЗ:</b> при чётном n → a ≥ 0</p>
+    <p><b>Свойства:</b></p>
+    <p>ⁿ√(ab) = ⁿ√a · ⁿ√b</p>
+    <p>ⁿ√(a/b) = ⁿ√a / ⁿ√b</p>
+    <p>(ⁿ√a)ᵐ = √[n/m]{a}</p>
+</div>
+
+<div class="test">
+    <h2>Показательная функция</h2>
+    <p><b>Вид:</b> y = aˣ, a > 0, a ≠ 1</p>
+    <p><b>Свойства:</b> a > 1 → возрастает; 0 < a < 1 → убывает</p>
+    <p><b>Основные формулы:</b></p>
+    <p>aˣ · aʸ = a^(x+y)</p>
+    <p>aˣ / aʸ = a^(x−y)</p>
+    <p>(aˣ)ʸ = a^(xy)</p>
+    <p>a⁰ = 1, a⁻ˣ = 1/aˣ</p>
+</div>
+
+<div class="test">
+    <h2>Логарифмы</h2>
+    <p><b>Определение:</b> logₐb = x ⇔ aˣ = b</p>
+    <p><b>Свойства:</b></p>
+    <p>logₐ(bc) = logₐb + logₐc</p>
+    <p>logₐ(b/c) = logₐb − logₐc</p>
+    <p>logₐ(bⁿ) = n·logₐb</p>
+    <p><b>Переход к новому основанию:</b></p>
+    <p>logₐb = log b / log a</p>
+</div>
+
+<div class="test">
+    <h2>Тригонометрия</h2>
+    <p><b>Основное тождество:</b> sin²x + cos²x = 1</p>
+    <p><b>tgx = sinx / cosx</b>, <b>ctgx = cosx / sinx</b></p>
+    <p><b>Формулы приведения:</b> sin(π−x)=sinx, cos(π−x)=−cosx</p>
+    <p><b>Формулы двойного угла:</b></p>
+    <p>sin2x = 2sinx·cosx</p>
+    <p>cos2x = cos²x − sin²x</p>
+    <p>tg2x = 2tgx / (1 − tg²x)</p>
+</div>
+
+<div class="test">
+    <h2>Прогрессии</h2>
+    <p><b>Арифметическая:</b></p>
+    <p>aₙ = a₁ + (n−1)d</p>
+    <p>Sₙ = (a₁ + aₙ)·n / 2</p>
+    <p><b>Геометрическая:</b></p>
+    <p>bₙ = b₁·qⁿ⁻¹</p>
+    <p>Sₙ = b₁·(qⁿ − 1)/(q − 1), q ≠ 1</p>
+    <p><b>Бесконечная геом. прогрессия:</b></p>
+    <p>S = b₁ / (1 − q), |q| < 1</p>
+</div>
+</body>
+</html>
+<script src="script.js"></script>

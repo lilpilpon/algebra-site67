@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Алгебра: контрольные</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-top">
+    <h1 class="logo">Алгебра: контрольные</h1>
+
+    <div class="right-controls">
+      <button id="themeToggle" class="theme-btn">🌙</button>
+      <div class="burger" id="burger">☰</div>
+    </div>
+  </div>
+
+  <nav class="main-nav" id="menu">
+    <a href="index.html">Главная</a>
+    <a href="conspects.html">Конспекты</a>
+    <a href="formulas.html">Формулы</a>
+    <a href="tests.html">Тесты</a>
+    <a href="final.html">Контрольная</a>
+    <a href="about.html">О проекте</a>
+  </nav>
+</header>
+
+<div class="layout">
+
+  <!-- ЛЕВАЯ ЧАСТЬ -->
+  <main class="main-content">
+
+    <!-- ПОИСК В САМЫЙ ВЕРХ -->
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="🔍 Найти тему...">
+      <div id="searchResults"></div>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+      <h2>Подготовка к контрольной без стресса</h2>
+      <p>10–15 минут в день — и ты готов на 4–5</p>
+      <a href="tests.html" class="start-btn">Начать тренировку</a>
+    </section>
+
+    <!-- 3 РАЗДЕЛА -->
+    <section class="sections">
+      <div class="card">
+        <h3>📘 Конспекты</h3>
+        <p>Кратко и понятно по каждой теме</p>
+        <a href="conspects.html">Перейти</a>
+      </div>
+
+      <div class="card">
+        <h3>🧠 Формулы</h3>
+        <p>Все важные формулы в одном месте</p>
+        <a href="formulas.html">Открыть</a>
+      </div>
+
+      <div class="card">
+        <h3>📝 Тесты</h3>
+        <p>Проверь себя перед контрольной</p>
+        <a href="tests.html">Пройти</a>
+      </div>
+    </section>
+
+    <!-- ПРОГРЕСС -->
+    <section class="progress-section">
+      <h2>Твой прогресс</h2>
+      <p>Баллы: <span id="pointsDisplay">0</span></p>
+
+      <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+
+      <p>Уровень: <span id="levelDisplay">Новичок</span></p>
+      <p>🔥 Серия дней: <span id="streakDisplay">0</span></p>
+    </section>
+
+    <!-- ДОСТИЖЕНИЯ -->
+    <section class="achievements">
+      <h2>🏆 Достижения</h2>
+      <ul id="achievementsList">
+        <li>Пока достижений нет</li>
+      </ul>
+    </section>
+
+  </main>
+
+
+  <!-- ПРАВАЯ ЧАСТЬ — ЛИДЕРБОРД -->
+  <aside class="leaderboard">
+    <h2>🥇 Лидерборд</h2>
+
+    <div class="leaderboard-input">
+      <input type="text" id="playerName" placeholder="Ваше имя">
+      <button onclick="savePlayer()">Сохранить</button>
+    </div>
+
+    <div id="leaderboard"></div>
+  </aside>
+
+</div>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script src="script.js"></script>
+</body>
+</main>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Быстрые тесты</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+
+<header class="site-header">
+
+  <div class="header-top">
+    <h1 class="logo">Алгебра: контрольные</h1>
+
+    <div class="right-controls">
+      <button id="themeToggle" class="theme-btn">🌙</button>
+      <div class="burger" id="burger">☰</div>
+    </div>
+  </div>
+
+ <nav class="main-nav" id="menu">
+  <a href="index.html">Главная</a>
+  <a href="conspects.html">Конспекты</a>
+  <a href="formulas.html">Формулы</a>
+  <a href="tests.html">Тесты</a>
+  <a href="final.html">Контрольная</a>
+  <a href="about.html">О проекте</a>
+</nav>
+</header>
+<div id="timer" data-time="10">10:00</div>
+
+<div class="ai-panel">
+
+<select id="topicSelect">
+  <option value="any">Любая тема</option>
+  <option value="quadratic">Квадратные уравнения</option>
+  <option value="exponential">Показательные</option>
+  <option value="logarithm">Логарифмы</option>
+  <option value="trigonometry">Тригонометрия</option>
+  <option value="progression">Прогрессии</option>
+</select>
+
+<button id="generateBtn">Сгенерировать</button>
+</div>
+
+<!-- ЗАДАНИЯ -->
+<div id="tasks"></div>
+
+<div style="text-align: center;">
+
+<button class="orange-btn" onclick="checkAll()">Проверить работу</button>
+</div>
+
+<div class="result" id="result"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

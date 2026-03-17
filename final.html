@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Итоговая контрольная работа</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header class="site-header">
+
+  <div class="header-top">
+    <h1 class="logo">Алгебра: контрольные</h1>
+
+    <div class="right-controls">
+      <button id="themeToggle" class="theme-btn">🌙</button>
+      <div class="burger" id="burger">☰</div>
+    </div>
+  </div>
+
+  <nav class="main-nav" id="menu"> 
+    <a href="index.html">Главная</a>
+    <a href="conspects.html">Конспекты</a>
+    <a href="formulas.html">Формулы</a>
+    <a href="tests.html">Тесты</a>
+    <a href="final.html">Контрольная</a>
+    <a href="about.html">О проекте</a>
+  </nav>
+</header>
+<div id="recommendation-box"></div>
+
+<!-- ТАЙМЕР -->
+<div id="timer" data-time="40" >
+  40:00
+</div>
+
+<div class="test">
+
+<h2>Итоговая контрольная работа</h2>
+
+<div id="finalTasks"></div>
+
+<div style="text-align:center; margin:30px 0;">
+  <button class="orange-btn" onclick="checkAll()">Проверить тест</button>
+</div>
+
+<p id="result"></p>
+
+</div>
+
+<div id="feedback" class="feedback"></div>
+<script src="script.js"></script>
+</body>
+</html>

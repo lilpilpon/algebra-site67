@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Тест: Корень n-й степени</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header>
+  <h1>Тест по теме «Корень n-й степени»</h1>
+</header>
+
+<div id="timer" class="timer">10:00</div>
+
+<form>
+
+<!-- 1 -->
+<div class="question" data-answer="Да">
+  <p>1. Корнем n-й степени из числа a называется неотрицательное число, n-я степень которого равна a.</p>
+  <label><input type="radio" name="q1" value="Да"> Да</label><br>
+  <label><input type="radio" name="q1" value="Нет"> Нет</label>
+</div>
+
+<!-- 2 -->
+<div class="question" data-answer="Да">
+  <p>2. Арифметическим корнем n-й степени из числа a называют неотрицательное число, n-я степень которого равна a.</p>
+  <label><input type="radio" name="q2" value="Да"> Да</label><br>
+  <label><input type="radio" name="q2" value="Нет"> Нет</label>
+</div>
+
+<!-- 3 -->
+<div class="question" data-answer="Да">
+  <p>3. Для корней нечётной степени верно равенство: ⁿ√(−a) = −ⁿ√a.</p>
+  <label><input type="radio" name="q3" value="Да"> Да</label><br>
+  <label><input type="radio" name="q3" value="Нет"> Нет</label>
+</div>
+
+<!-- 4 -->
+<div class="question" data-answer="ⁿ√a · ⁿ√b">
+  <p>4. Дополните формулу: ⁿ√(ab) =</p>
+  <input type="text">
+</div>
+
+<!-- 5 -->
+<div class="question" data-answer="ⁿ√a / ⁿ√b">
+  <p>5. Дополните формулу: ⁿ√(a / b) =</p>
+  <input type="text">
+</div>
+
+<!-- 6 -->
+<div class="question" data-answer="2">
+  <p>6. Найдите значение выражения: √4</p>
+  <label><input type="radio" name="q6" value="1"> 1</label><br>
+  <label><input type="radio" name="q6" value="2"> 2</label><br>
+  <label><input type="radio" name="q6" value="4"> 4</label><br>
+  <label><input type="radio" name="q6" value="8"> 8</label>
+</div>
+
+<!-- 7 -->
+<div class="question" data-answer="Нет">
+  <p>7. Верно ли утверждение: √(−9) существует в действительных числах?</p>
+  <label><input type="radio" name="q7" value="Да"> Да</label><br>
+  <label><input type="radio" name="q7" value="Нет"> Нет</label>
+</div>
+
+<button type="button" onclick="finishTest()">Проверить</button>
+<div id="result"></div>
+
+</form>
+
+<script src="script.js"></script>
+<script>
+  startTestTimer(10);
+</script>
+
+</body>
+<body data-topic="root"></body>
+</html>
